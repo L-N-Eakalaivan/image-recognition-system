@@ -1,0 +1,19 @@
+{
+  "name": "Image Classifier",
+  "description": "Placeholder for CNN model",
+  "input_shape": "(32, 32, 3)",
+  "num_classes": 10,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "note": "Replace this file with a trained model using model_training.py"
+}
